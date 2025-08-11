@@ -1,0 +1,72 @@
+[
+    {
+      "id": 1,
+      "title": "Dune Awakening",
+      "genre": "adventure",
+      "price": 49.99,
+      "image": "images/adventure1.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Black Myth: Wukong",
+      "genre": "adventure",
+      "price": 43.79,
+      "image": "images/adventure2.jpg"
+    },
+    {
+      "id": 3,
+      "title": "Cyberpunk 2077",
+      "genre": "rpg",
+      "price": 59.99,
+      "image": "images/rpg1.jpg"
+    },
+    {
+      "id": 4,
+      "title": "Persona 3 Reload",
+      "genre": "rpg",
+      "price": 30.00,
+      "image": "images/rpg2.jpg"
+    },
+    {
+      "id": 5,
+      "title": "Counter Strike 2",
+      "genre": "shooter",
+      "price": 14.99,
+      "image": "images/shooter1.jpg"
+    },
+    {
+      "id": 6,
+      "title": "Overwatch 2",
+      "genre": "shooter",
+      "price": 20.99,
+      "image": "images/shooter2.jpg"
+    },
+    {
+      "id": 7,
+      "title": "Lethal Company",
+      "genre": "horror",
+      "price": 9.99,
+      "image": "images/horror1.jpg"
+    },
+    {
+      "id": 8,
+      "title": "Pacify",
+      "genre": "horror",
+      "price": 9.99,
+      "image": "images/horror2.jpg"
+    },
+    {
+      "id": 9,
+      "title": "Stardew Valley",
+      "genre": "casual",
+      "price": 14.99,
+      "image": "images/casual1.jpg"
+    },
+    {
+      "id": 10,
+      "title": "Cities Skyline",
+      "genre": "casual",
+      "price": 22.99,
+      "image": "images/casual2.jpg"
+    }
+  ]
